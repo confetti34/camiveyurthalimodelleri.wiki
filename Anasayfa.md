@@ -1,0 +1,1 @@
+Celebizade halı modelleri senelerce sizlere hizmet vermiş ve bir çok **cami halı modelleri** ve yurt halı modelleri üretmiştir. Bir çok referansa sahip olan celebizade halı bir çok başarıyı elde etmiş ve bir çok halı modelleri tasarlayarak sizlere sunmuştur. Artık online olarak da hizmet vermekte olan celebizade halı ile online olarak kolaylıkla alışveriş yapabilirsiniz.
